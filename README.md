@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- Header banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Jan%20%E2%80%94%20Jaydee94&fontSize=46&fontColor=fff&animation=twinkling&fontAlignY=34&desc=Cloud%20Engineer%20%E2%80%A2%20Kubernetes%20%26%20OpenShift%20%E2%80%A2%20Open%20Source&descAlignY=56&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Jan%20%E2%80%94%20Jaydee94&fontSize=46&fontColor=fff&animation=twinkling&fontAlignY=34&desc=Cloud%20Engineer%20%E2%80%A2%20Kubernetes%20%26%20OpenShift%20%E2%80%A2%20Open%20Source&descAlignY=56&descSize=18" alt="Jan — Jaydee94: Cloud Engineer, Kubernetes &amp; OpenShift, Open Source" />
 
 <!-- Typing SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6E57F7&center=true&vCenter=true&width=620&lines=Cloud-Native+Engineer+%F0%9F%9A%80;Kubernetes+%26+OpenShift+Specialist+%E2%98%81%EF%B8%8F;Open+Source+Maintainer+%F0%9F%94%A7;Home+Lab+Tinkerer+%F0%9F%8F%A0;GitOps+%26+Automation+Advocate+%E2%9A%99%EF%B8%8F" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6E57F7&center=true&vCenter=true&width=620&lines=Cloud-Native+Engineer+%F0%9F%9A%80;Kubernetes+%26+OpenShift+Specialist+%E2%98%81%EF%B8%8F;Open+Source+Maintainer+%F0%9F%94%A7;Home+Lab+Tinkerer+%F0%9F%8F%A0;GitOps+%26+Automation+Advocate+%E2%9A%99%EF%B8%8F" alt="Cloud-Native Engineer, Kubernetes &amp; OpenShift Specialist, Open Source Maintainer" />
 
 <br/>
 
@@ -35,8 +35,8 @@ I'm a Cloud Engineer who lives at the intersection of **platforms, automation, a
 ## 🚀 What I'm Working On
 
 - 🔭 **Open source** — maintaining [`kubeseal-webgui`](https://github.com/Jaydee94/kubeseal-webgui), a community Web UI for Bitnami Sealed Secrets
-- 🦀 **Rust** — building [`hoppr`](https://github.com/Jaydee94/hoppr)
-- 🐍 **Python** — working on [`day-pilot`](https://github.com/Jaydee94/day-pilot)
+- 🦀 **Rust** — building [`hoppr`](https://github.com/Jaydee94/hoppr), a fast TUI for the servers you SSH into every day
+- 🐍 **Python** — working on [`day-pilot`](https://github.com/Jaydee94/day-pilot), a self-hosted family planner with an AI-written morning briefing
 - 🏠 **Home lab** — provisioning my self-hosted stack with Ansible ([`home-server`](https://github.com/Jaydee94/home-server))
 
 ---
@@ -74,7 +74,7 @@ I'm a Cloud Engineer who lives at the intersection of **platforms, automation, a
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078D7?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-0078D7?style=for-the-badge)
 ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
@@ -89,13 +89,13 @@ I'm a Cloud Engineer who lives at the intersection of **platforms, automation, a
 
 <div align="center">
   <a href="https://github.com/Jaydee94/kubeseal-webgui">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jaydee94&repo=kubeseal-webgui&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jaydee94&repo=kubeseal-webgui&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="kubeseal-webgui" />
   </a>
   <a href="https://github.com/Jaydee94/hoppr">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jaydee94&repo=hoppr&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jaydee94&repo=hoppr&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="hoppr" />
   </a>
   <a href="https://github.com/Jaydee94/day-pilot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jaydee94&repo=day-pilot&theme=tokyonight&hide_border=true&bg_color=1a1b27" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jaydee94&repo=day-pilot&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="day-pilot" />
   </a>
 </div>
 
@@ -106,12 +106,8 @@ I'm a Cloud Engineer who lives at the intersection of **platforms, automation, a
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
-| 🔐 [**kubeseal-webgui**](https://github.com/Jaydee94/kubeseal-webgui) | Web UI for Bitnami Sealed Secrets — encrypt secrets without touching the CLI | Vue.js · Python · Helm |
-| 🐹 [**tether**](https://github.com/Jaydee94/tether) | Go utility project | Go |
-| 🧩 [**TinyTeller**](https://github.com/Jaydee94/TinyTeller) | Small TypeScript app | TypeScript |
+| 🐹 [**tether**](https://github.com/Jaydee94/tether) | Time-limited, audited, privileged Kubernetes access | Go |
 | 🐱 [**fantasy-pokedex**](https://github.com/Jaydee94/fantasy-pokedex) | Host your own fantasy Pokédex | Vue.js |
-| 🖥️ [**home-server**](https://github.com/Jaydee94/home-server) | Home server provisioning & self-hosting setup | Ansible |
-| ⚔️ [**advent-of-code**](https://github.com/Jaydee94/advent-of-code) | Advent of Code solutions, mostly in Go | Go |
 
 </details>
 
@@ -150,6 +146,6 @@ A personal playground where I break things on purpose so I don't break them at w
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="" />
 
 </div>
