@@ -31,6 +31,10 @@ Cloud Engineer based in Koblenz, Germany, working with Kubernetes and OpenShift 
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaydee94&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&langs_count=8" alt="Top Languages" />
 </div>
 
+## 📫 Let's Connect
+
+Reach me on [**LinkedIn**](https://www.linkedin.com/in/jan-herber).
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="" />
